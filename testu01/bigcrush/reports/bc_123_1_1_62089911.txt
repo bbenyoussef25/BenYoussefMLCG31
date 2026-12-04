@@ -1,0 +1,3845 @@
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+                 Starting BigCrush
+                 Version: TestU01 1.2.3
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+
+***********************************************************
+Test smarsa_SerialOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N =  1,  n = 1000000000,  r =  0,   d =  256,   t =  3,
+       Sparse =  FALSE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =           16777216
+       Expected number per cell =   59.604645
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =   0.0083558402,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          : 16711680
+Value of the statistic                : 9.24e+6
+p-value of test                       : 1 - eps1    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:38.09
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_SerialOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N =  1,  n = 1000000000,  r = 22,   d =  256,   t =  3,
+       Sparse =  FALSE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =           16777216
+       Expected number per cell =   59.604645
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =   0.0083558402,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          : 16711680
+Value of the statistic                : 9.24e+6
+p-value of test                       : 1 - eps1    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:44.45
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r =  0,   d = 2097152,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :        0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333120
+  j =  1                              :        600000000
+  j =  2                              :                0
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:02:26.56
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r =  9,   d = 2097152,   t =  2,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :        0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333120
+  j =  1                              :        600000000
+  j =  2                              :                0
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:02:27.54
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r =  0,   d = 16384,   t =  3,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :        0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333120
+  j =  1                              :        600000000
+  j =  2                              :                0
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:43.83
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r = 16,   d = 16384,   t =  3,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :        0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333120
+  j =  1                              :        600000000
+  j =  2                              :                0
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:50.27
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r =  0,   d =   64,   t =  7,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :        0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333120
+  j =  1                              :        600000000
+  j =  2                              :                0
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:43.70
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r = 24,   d =   64,   t =  7,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :        0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333120
+  j =  1                              :        600000000
+  j =  2                              :                0
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:54.90
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r =  0,   d =    8,   t = 14,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :       17
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333137
+  j =  1                              :        599999966
+  j =  2                              :               17
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:42.03
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r = 27,   d =    8,   t = 14,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :       15
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795333135
+  j =  1                              :        599999970
+  j =  2                              :               15
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:50.89
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r =  0,   d =    4,   t = 21,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :     1105
+p-value of test                       : 1 - 2.2e-13    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795334225
+  j =  1                              :        599997790
+  j =  2                              :             1105
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:33.72
+
+Generator state:
+
+
+
+
+***********************************************************
+Test smarsa_CollisionOver calling smultin_MultinomialOver
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_MultinomialOver test:
+-----------------------------------------------
+   N = 30,  n = 20000000,  r = 28,   d =    4,   t = 21,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellSerial
+       Number of cells = d^t =      4398046511104
+       Expected number per cell =  1 /  219902.33
+       EColl = n^2 / (2k) =  45.47473509
+       Hashing =   TRUE
+
+       Collision test
+
+       CollisionOver:   density = n / k =  1 /  219902.33
+       Expected number of collisions = Mu =      45.47
+
+
+-----------------------------------------------
+Results of CollisionOver test:
+
+POISSON approximation                 :
+Expected number of collisions = N*Mu  :     1364.24
+Observed number of collisions         :     1107
+p-value of test                       : 1 - 3.4e-13    *****
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :  131940795334227
+  j =  1                              :        599997786
+  j =  2                              :             1107
+  j =  3                              :                0
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:03:39.23
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 100,  n = 10000000,  r =  0,    d = 2147483648,    t = 2,    p = 1
+
+
+      Number of cells = d^t = 4611686018427387904
+      Lambda = Poisson mean =      54.2101
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    5421.01
+Total observed number                 : 999556856
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:56.15
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r =  0,    d = 2097152,    t = 3,    p = 1
+
+
+      Number of cells = d^t = 9223372036854775808
+      Lambda = Poisson mean =     216.8404
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    4336.81
+Total observed number                 : 399671490
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:42.13
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 14,    d = 65536,    t = 4,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 : 599479974
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:46.03
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r =  0,    d = 512,    t = 7,    p = 1
+
+
+      Number of cells = d^t = 9223372036854775808
+      Lambda = Poisson mean =     216.8404
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    4336.81
+Total observed number                 : 394035203
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:11.38
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r =  7,    d = 512,    t = 7,    p = 1
+
+
+      Number of cells = d^t = 9223372036854775808
+      Lambda = Poisson mean =     216.8404
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    4336.81
+Total observed number                 : 394035876
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:10.96
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 14,    d = 256,    t = 8,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 : 590851908
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:25.25
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 22,    d = 256,    t = 8,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 : 590851671
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:18.86
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r =  0,    d = 16,    t = 16,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 : 336884765
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:04:23.88
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_BirthdaySpacings test:
+-----------------------------------------------
+   N = 20,  n = 30000000,  r = 26,    d = 16,    t = 16,    p = 1
+
+
+      Number of cells = d^t = 18446744073709551616
+      Lambda = Poisson mean =     365.9182
+
+
+----------------------------------------------------
+Total expected number = N*Lambda      :    7318.36
+Total observed number                 : 336883584
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:04:20.48
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+snpair_ClosePairs test:
+-----------------------------------------------
+   N = 30,  n = 6000000,  r =  0,  t = 3,  p = 0,  m = 30,  Torus =  TRUE
+
+*********  WARNING in file  gofs.c  on line  449
+*********  gofs_AndersonDarling:   N <= 0
+*********  WARNING in file  fbar.c  on line  486
+*********  fbar_AndersonDarling:   N < 1
+
+---------------------------------------
+Test based on the 2 nearest points (NP):
+
+Stat. AD on the N values (NP)         : 1072.10
+p-value of test                       :   eps      *****
+
+
+A2 test based on the spacings between the
+   successive jump times of process Y_n(t):
+
+A2 test on the values of A2 (m-NP)    : 1072.10
+p-value of test                       :   eps      *****
+
+Test on the Nm values of W_{n,i}(mNP1):28538.13
+p-value of test                       :   eps      *****
+
+Test on the jump times of Y
+   (superposition of Yn):
+
+Expected number of jumps of Y = mN    :     900
+Number of jumps of Y                  :       0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------------------------
+CPU time used                    :  00:03:27.53
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+snpair_ClosePairs test:
+-----------------------------------------------
+   N = 20,  n = 4000000,  r =  0,  t = 5,  p = 0,  m = 30,  Torus =  TRUE
+
+*********  WARNING in file  gofs.c  on line  449
+*********  gofs_AndersonDarling:   N <= 0
+*********  WARNING in file  fbar.c  on line  486
+*********  fbar_AndersonDarling:   N < 1
+
+---------------------------------------
+Test based on the 2 nearest points (NP):
+
+Stat. AD on the N values (NP)         :  714.74
+p-value of test                       :   eps      *****
+
+
+A2 test based on the spacings between the
+   successive jump times of process Y_n(t):
+
+A2 test on the values of A2 (m-NP)    :  714.74
+p-value of test                       :   eps      *****
+
+Test on the Nm values of W_{n,i}(mNP1):20021.59
+p-value of test                       :   eps      *****
+
+Test on the jump times of Y
+   (superposition of Yn):
+
+Expected number of jumps of Y = mN    :     600
+Number of jumps of Y                  :       0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------------------------
+CPU time used                    :  00:03:16.76
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+snpair_ClosePairs test:
+-----------------------------------------------
+   N = 10,  n = 3000000,  r =  0,  t = 9,  p = 0,  m = 30,  Torus =  TRUE
+
+*********  WARNING in file  gofs.c  on line  449
+*********  gofs_AndersonDarling:   N <= 0
+*********  WARNING in file  fbar.c  on line  486
+*********  fbar_AndersonDarling:   N < 1
+
+---------------------------------------
+Test based on the 2 nearest points (NP):
+
+Stat. AD on the N values (NP)         :  357.37
+p-value of test                       :3.2e-157    *****
+
+
+A2 test based on the spacings between the
+   successive jump times of process Y_n(t):
+
+A2 test on the values of A2 (m-NP)    :  357.37
+p-value of test                       :3.2e-157    *****
+
+Test on the Nm values of W_{n,i}(mNP1):10010.80
+p-value of test                       :   eps      *****
+
+Test on the jump times of Y
+   (superposition of Yn):
+
+Expected number of jumps of Y = mN    :     300
+Number of jumps of Y                  :       0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------------------------
+CPU time used                    :  00:06:30.26
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+snpair_ClosePairs test:
+-----------------------------------------------
+   N =  5,  n = 2000000,  r =  0,  t = 16,  p = 0,  m = 30,  Torus =  TRUE
+
+*********  WARNING in file  gofs.c  on line  449
+*********  gofs_AndersonDarling:   N <= 0
+*********  WARNING in file  fbar.c  on line  486
+*********  fbar_AndersonDarling:   N < 1
+
+---------------------------------------
+Test based on the 2 nearest points (NP):
+
+Stat. AD on the N values (NP)         :  178.68
+p-value of test                       : 1.8e-79    *****
+
+
+A2 test based on the spacings between the
+   successive jump times of process Y_n(t):
+
+A2 test on the values of A2 (m-NP)    :  178.68
+p-value of test                       : 1.8e-79    *****
+
+Test on the Nm values of W_{n,i}(mNP1): 4892.08
+p-value of test                       :   eps      *****
+
+Test on the jump times of Y
+   (superposition of Yn):
+
+Expected number of jumps of Y = mN    :     150
+Number of jumps of Y                  :       0
+p-value of test                       : 1 - eps1    *****
+
+-----------------------------------------------
+CPU time used                    :  00:07:52.03
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000000,  r =  0,   d =    8,   k =    8
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    7
+Chi-square statistic                  :   11.85
+p-value of test                       :    0.11
+
+-----------------------------------------------
+CPU time used                    :  00:01:04.10
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 400000000,  r = 27,   d =    8,   k =    8
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    7
+Chi-square statistic                  :    8.45
+p-value of test                       :    0.29
+
+-----------------------------------------------
+CPU time used                    :  00:01:13.31
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   d =   32,   k =   32
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   18
+Chi-square statistic                  :   11.30
+p-value of test                       :    0.88
+
+-----------------------------------------------
+CPU time used                    :  00:01:04.18
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_SimpPoker test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r = 25,   d =   32,   k =   32
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   18
+Chi-square statistic                  :   26.57
+p-value of test                       :    0.09
+
+-----------------------------------------------
+CPU time used                    :  00:01:15.64
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 200000000,  r =  0,   d =    8
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   54
+Chi-square statistic                  :  154.71
+p-value of test                       : 1.2e-11    *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:13.81
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 200000000,  r = 10,   d =    8
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   54
+Chi-square statistic                  :  158.47
+p-value of test                       : 3.3e-12    *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:25.63
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 200000000,  r = 20,   d =    8
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   54
+Chi-square statistic                  :  157.18
+p-value of test                       : 5.2e-12    *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:25.97
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_CouponCollector test:
+-----------------------------------------------
+   N =  1,  n = 200000000,  r = 27,   d =    8
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   54
+Chi-square statistic                  :  153.02
+p-value of test                       : 2.1e-11    *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:23.60
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 500000000,  r =  0,   Alpha =        0,   Beta  =   0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :  232
+Chi-square statistic                  :  935.40
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:16.57
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 300000000,  r = 25,   Alpha =        0,   Beta  =  0.03125
+
+
+-----------------------------------------------
+Number of degrees of freedom          :  434
+Chi-square statistic                  : 1751.46
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:36.56
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   Alpha =        0,   Beta  = 0.0078125
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 1437
+Chi-square statistic                  : 8433.17
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:41.97
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_Gap test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r = 20,   Alpha =        0,   Beta  = 0.000976562
+
+
+-----------------------------------------------
+Number of degrees of freedom          : 7046
+Chi-square statistic                  :35927.65
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:32.17
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_Run test:
+-----------------------------------------------
+   N =  5,  n = 1000000000,  r =  0,   Up = FALSE
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.11
+p-value of test                       :    0.83
+
+Kolmogorov-Smirnov- statistic = D-    :    0.28
+p-value of test                       :    0.40
+
+Anderson-Darling statistic = A2       :    0.56
+p-value of test                       :    0.68
+
+Test on the sum of all N observations
+Number of degrees of freedom          :   30
+Chi-square statistic                  :   34.32
+p-value of test                       :    0.27
+
+-----------------------------------------------
+CPU time used                    :  00:01:21.53
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_Run test:
+-----------------------------------------------
+   N = 10,  n = 1000000000,  r = 15,   Up =  TRUE
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.51
+p-value of test                       :  3.3e-3
+
+Kolmogorov-Smirnov- statistic = D-    : 1.94e-3
+p-value of test                       :    0.9980
+
+Anderson-Darling statistic = A2       :    9.17
+p-value of test                       :  3.7e-5    *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          :   60
+Chi-square statistic                  :   26.55
+p-value of test                       : 1 -  5.5e-5    *****
+
+-----------------------------------------------
+CPU time used                    :  00:03:23.56
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Permutation calling smultin_Multinomial
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 1000000000,  r =  5,   t =  3,
+       Sparse =  FALSE
+
+       GenerCell = smultin_GenerCellPermut
+       Number of cells = t! =                  6
+       Expected number per cell =  1.6666667e+08
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  2.5000002e-09,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :    5
+Value of the statistic                :    1.26
+p-value of test                       :    0.94
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:33.68
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Permutation calling smultin_Multinomial
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 1000000000,  r =  5,   t =  5,
+       Sparse =  FALSE
+
+       GenerCell = smultin_GenerCellPermut
+       Number of cells = t! =                120
+       Expected number per cell =   8333333.3
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  5.9500005e-08,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          :  119
+Value of the statistic                :   59.85
+p-value of test                       : 1 -  1.2e-6    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:09.98
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Permutation calling smultin_Multinomial
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 500000000,  r =  5,   t =  7,
+       Sparse =  FALSE
+
+       GenerCell = smultin_GenerCellPermut
+       Number of cells = t! =               5040
+       Expected number per cell =   99206.349
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =  5.0390004e-06,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          : 5039
+Value of the statistic                : 8693.95
+p-value of test                       :   eps      *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:02.57
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_Permutation calling smultin_Multinomial
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N =  1,  n = 500000000,  r = 10,   t = 10,
+       Sparse =  FALSE
+
+       GenerCell = smultin_GenerCellPermut
+       Number of cells = t! =            3628800
+       Expected number per cell =    137.7866
+       Hashing =  FALSE
+
+   For Delta > -1, we use the ChiSquare approximation
+   Correction factor of the ChiSquare: 
+       Delta =     1,    Mu =   0.0036287993,    Sigma =          1
+
+-----------------------------------------------
+Test Results for Delta =   1.0000
+
+Number of degrees of freedom          : 3628799
+Value of the statistic                : 3.61e+6
+p-value of test                       : 1 - 2.2e-10    *****
+
+
+-----------------------------------------------
+CPU time used                    :  00:03:11.64
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_CollisionPermut calling smultin_Multinomial
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r =  0,   t = 14,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellPermut
+       Number of cells = t! =        87178291200
+       Expected number per cell =  1 /  4358.9146
+       EColl = n^2 / (2k) =   2294.14912
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2293.9736,    Sigma =    47.8841
+
+-----------------------------------------------
+Test Results for Collisions
+
+For the total number of collisions, we use
+      the Poisson approximation:
+Expected number of collisions = N*Mu  :    45879.47
+Observed number of collisions         :    45908
+p-value of test                       :    0.45
+
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :    1743165869908
+  j =  1                              :        399908187
+  j =  2                              :            45902
+  j =  3                              :                3
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:05:25.48
+
+Generator state:
+
+
+
+
+***********************************************************
+Test sknuth_CollisionPermut calling smultin_Multinomial
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smultin_Multinomial test:
+-----------------------------------------------
+   N = 20,  n = 20000000,  r = 10,   t = 14,
+       Sparse =   TRUE
+
+       GenerCell = smultin_GenerCellPermut
+       Number of cells = t! =        87178291200
+       Expected number per cell =  1 /  4358.9146
+       EColl = n^2 / (2k) =   2294.14912
+       Hashing =   TRUE
+
+       Collision test,    Mu =      2293.9736,    Sigma =    47.8841
+
+-----------------------------------------------
+Test Results for Collisions
+
+For the total number of collisions, we use
+      the Poisson approximation:
+Expected number of collisions = N*Mu  :    45879.47
+Observed number of collisions         :    45802
+p-value of test                       :    0.64
+
+
+-----------------------------
+Total number of cells containing j balls
+
+  j =  0                              :    1743165869802
+  j =  1                              :        399908402
+  j =  2                              :            45790
+  j =  3                              :                6
+  j =  4                              :                0
+  j =  5                              :                0
+
+-----------------------------------------------
+CPU time used                    :  00:05:45.42
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N = 40,  n = 10000000,  r =  0,   d = 100000,   t =  8
+
+      Number of categories = 100000
+      Expected number per category  = 100.00
+
+
+-----------------------------------------------
+Test results for chi2 with 99999 degrees of freedom:
+
+Kolmogorov-Smirnov+ statistic = D+    :    1.00
+p-value of test                       :7.5e-128    *****
+
+Kolmogorov-Smirnov- statistic = D-    :1.57e-19
+p-value of test                       : 1 - eps1    *****
+
+Anderson-Darling statistic = A2       :  589.51
+p-value of test                       :3.8e-258    *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 3999960
+Chi-square statistic                  : 3.90e+6
+p-value of test                       : 1 - eps1    *****
+
+
+-----------------------------------------------
+Test results for Anderson-Darling:
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.18
+p-value of test                       :    0.07
+
+Kolmogorov-Smirnov- statistic = D-    :   0.013
+p-value of test                       :    0.98
+
+Anderson-Darling statistic = A2       :    1.73
+p-value of test                       :    0.13
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:48.28
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N = 30,  n = 10000000,  r =  0,   d = 100000,   t = 16
+
+      Number of categories = 100000
+      Expected number per category  = 100.00
+
+
+-----------------------------------------------
+Test results for chi2 with 99999 degrees of freedom:
+
+Kolmogorov-Smirnov+ statistic = D+    :    1.00
+p-value of test                       :   eps      *****
+
+Kolmogorov-Smirnov- statistic = D-    :6.88e-45
+p-value of test                       : 1 - eps1    *****
+
+Anderson-Darling statistic = A2       : 1072.10
+p-value of test                       :   eps      *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 2999970
+Chi-square statistic                  : 2.84e+6
+p-value of test                       : 1 - eps1    *****
+
+
+-----------------------------------------------
+Test results for Anderson-Darling:
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.082
+p-value of test                       :    0.63
+
+Kolmogorov-Smirnov- statistic = D-    :    0.15
+p-value of test                       :    0.22
+
+Anderson-Darling statistic = A2       :    0.53
+p-value of test                       :    0.72
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:43.90
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N = 20,  n = 10000000,  r =  0,   d = 100000,   t = 24
+
+      Number of categories = 100000
+      Expected number per category  = 100.00
+
+
+-----------------------------------------------
+Test results for chi2 with 99999 degrees of freedom:
+
+Kolmogorov-Smirnov+ statistic = D+    :    1.00
+p-value of test                       :   eps      *****
+
+Kolmogorov-Smirnov- statistic = D-    :6.15e-83
+p-value of test                       : 1 - eps1    *****
+
+Anderson-Darling statistic = A2       :  714.74
+p-value of test                       :   eps      *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 1999980
+Chi-square statistic                  : 1.85e+6
+p-value of test                       : 1 - eps1    *****
+
+
+-----------------------------------------------
+Test results for Anderson-Darling:
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.10
+p-value of test                       :    0.61
+
+Kolmogorov-Smirnov- statistic = D-    :    0.22
+p-value of test                       :    0.13
+
+Anderson-Darling statistic = A2       :    0.83
+p-value of test                       :    0.46
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:19.47
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sknuth_MaxOft test:
+-----------------------------------------------
+   N = 20,  n = 10000000,  r =  0,   d = 100000,   t = 32
+
+      Number of categories = 100000
+      Expected number per category  = 100.00
+
+
+-----------------------------------------------
+Test results for chi2 with 99999 degrees of freedom:
+
+Kolmogorov-Smirnov+ statistic = D+    :    1.00
+p-value of test                       :   eps      *****
+
+Kolmogorov-Smirnov- statistic = D-    :6.08e-133
+p-value of test                       : 1 - eps1    *****
+
+Anderson-Darling statistic = A2       :  714.74
+p-value of test                       :   eps      *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 1999980
+Chi-square statistic                  : 1.80e+6
+p-value of test                       : 1 - eps1    *****
+
+
+-----------------------------------------------
+Test results for Anderson-Darling:
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.13
+p-value of test                       :    0.45
+
+Kolmogorov-Smirnov- statistic = D-    :    0.13
+p-value of test                       :    0.46
+
+Anderson-Darling statistic = A2       :    0.42
+p-value of test                       :    0.83
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:32.51
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleProd test:
+-----------------------------------------------
+   N = 40,  n = 10000000,  r =  0,   t = 8
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.23
+p-value of test                       :    0.01
+
+Kolmogorov-Smirnov- statistic = D-    :   0.022
+p-value of test                       :    0.95
+
+Anderson-Darling statistic = A2       :    3.20
+p-value of test                       :    0.02
+
+-----------------------------------------------
+CPU time used                    :  00:01:42.97
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleProd test:
+-----------------------------------------------
+   N = 20,  n = 10000000,  r =  0,   t = 16
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.22
+p-value of test                       :    0.13
+
+Kolmogorov-Smirnov- statistic = D-    :   0.062
+p-value of test                       :    0.82
+
+Anderson-Darling statistic = A2       :    0.79
+p-value of test                       :    0.49
+
+-----------------------------------------------
+CPU time used                    :  00:01:04.43
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleProd test:
+-----------------------------------------------
+   N = 20,  n = 10000000,  r =  0,   t = 24
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.070
+p-value of test                       :    0.79
+
+Kolmogorov-Smirnov- statistic = D-    :    0.12
+p-value of test                       :    0.53
+
+Anderson-Darling statistic = A2       :    0.52
+p-value of test                       :    0.73
+
+-----------------------------------------------
+CPU time used                    :  00:01:21.01
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleMean test:
+-----------------------------------------------
+   N = 20000000,  n = 30,  r =  0
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    : 1.33e-4
+p-value of test                       :    0.49
+
+Kolmogorov-Smirnov- statistic = D-    : 1.86e-4
+p-value of test                       :    0.25
+
+Anderson-Darling statistic = A2       :    0.70
+p-value of test                       :    0.56
+
+-----------------------------------------------
+CPU time used                    :  00:00:13.10
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleMean test:
+-----------------------------------------------
+   N = 20000000,  n = 30,  r = 10
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    : 1.20e-4
+p-value of test                       :    0.56
+
+Kolmogorov-Smirnov- statistic = D-    : 8.51e-5
+p-value of test                       :    0.75
+
+Anderson-Darling statistic = A2       :    0.48
+p-value of test                       :    0.77
+
+-----------------------------------------------
+CPU time used                    :  00:00:14.68
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleCorr test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r =  0,   k = 1
+
+
+-----------------------------------------------
+Normal statistic                      :   -0.48
+p-value of test                       :    0.68
+
+-----------------------------------------------
+CPU time used                    :  00:00:17.81
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SampleCorr test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r =  0,   k = 2
+
+
+-----------------------------------------------
+Normal statistic                      :   -0.23
+p-value of test                       :    0.59
+
+-----------------------------------------------
+CPU time used                    :  00:00:17.22
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 0,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.70
+p-value of test                       :    0.24
+
+-----------------------------------------------
+CPU time used                    :  00:00:55.55
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_AppearanceSpacings test:
+-----------------------------------------------
+   N =  1,   Q = 10000000,   K = 1000000000,   r = 27,   s = 3,   L = 15
+
+   Sequences of n = (K + Q)L =  15150000000 bits
+   Q = 10000000 initialization blocks
+   K = 1000000000 blocks for the test
+   the blocks have L = 15 bits
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.58
+p-value of test                       :    0.28
+
+-----------------------------------------------
+CPU time used                    :  00:00:54.57
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r =  0,  k = 256,  Alpha =      0,  Beta =   0.25
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   67
+Chi-square statistic                  :   85.32
+p-value of test                       :    0.07
+
+-----------------------------------------------
+CPU time used                    :  00:00:39.68
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 20,  k = 256,  Alpha =      0,  Beta =   0.25
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   67
+Chi-square statistic                  :   87.29
+p-value of test                       :    0.05
+
+-----------------------------------------------
+CPU time used                    :  00:00:44.78
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 28,  k = 256,  Alpha =      0,  Beta =   0.25
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   67
+Chi-square statistic                  :   73.02
+p-value of test                       :    0.29
+
+-----------------------------------------------
+CPU time used                    :  00:00:43.70
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r =  0,  k = 256,  Alpha =      0,  Beta = 0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   37
+Chi-square statistic                  :   79.50
+p-value of test                       :  6.1e-5    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:41.20
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 10,  k = 256,  Alpha =      0,  Beta = 0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   37
+Chi-square statistic                  :  103.63
+p-value of test                       :  3.1e-8    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:44.10
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_WeightDistrib test:
+-----------------------------------------------
+   N =  1,  n = 20000000,  r = 26,  k = 256,  Alpha =      0,  Beta = 0.0625
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   37
+Chi-square statistic                  :   54.77
+p-value of test                       :    0.03
+
+-----------------------------------------------
+CPU time used                    :  00:00:43.50
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+svaria_SumCollector test:
+-----------------------------------------------
+   N =  1,  n = 500000000,  r =  0,   g = 10
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   29
+Chi-square statistic                  :  222.44
+p-value of test                       :   eps      *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:35.65
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N = 10,  n = 1000000,  r =  0,    s = 5,    L = 30,    k = 30
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.15
+p-value of test                       :    0.60
+
+Kolmogorov-Smirnov- statistic = D-    :    0.42
+p-value of test                       :    0.02
+
+Anderson-Darling statistic = A2       :    2.46
+p-value of test                       :    0.05
+
+Test on the sum of all N observations
+Number of degrees of freedom          :   40
+Chi-square statistic                  :   47.99
+p-value of test                       :    0.18
+
+-----------------------------------------------
+CPU time used                    :  00:01:13.90
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N = 10,  n = 1000000,  r = 25,    s = 5,    L = 30,    k = 30
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.23
+p-value of test                       :    0.31
+
+Kolmogorov-Smirnov- statistic = D-    :   0.099
+p-value of test                       :    0.77
+
+Anderson-Darling statistic = A2       :    0.58
+p-value of test                       :    0.66
+
+Test on the sum of all N observations
+Number of degrees of freedom          :   40
+Chi-square statistic                  :   32.35
+p-value of test                       :    0.80
+
+-----------------------------------------------
+CPU time used                    :  00:01:14.11
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 5000,  r =  0,    s = 4,    L = 1000,    k = 1000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    3.84
+p-value of test                       :    0.28
+
+-----------------------------------------------
+CPU time used                    :  00:02:03.46
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 5000,  r = 26,    s = 4,    L = 1000,    k = 1000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    3
+Chi-square statistic                  :    4.92
+p-value of test                       :    0.18
+
+-----------------------------------------------
+CPU time used                    :  00:02:03.45
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 80,  r = 15,    s = 15,    L = 5000,    k = 5000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    2
+Chi-square statistic                  :    0.32
+p-value of test                       :    0.85
+
+-----------------------------------------------
+CPU time used                    :  00:01:53.32
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_MatrixRank test:
+-----------------------------------------------
+   N =  1,  n = 80,  r =  0,    s = 30,    L = 5000,    k = 5000
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    2
+Chi-square statistic                  :    0.69
+p-value of test                       :    0.71
+
+-----------------------------------------------
+CPU time used                    :  00:01:35.30
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_Savir2 test:
+-----------------------------------------------
+   N = 10,  n = 10000000,  r = 10,    m = 1048576,    t = 30
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.20
+p-value of test                       :    0.40
+
+Kolmogorov-Smirnov- statistic = D-    :   0.071
+p-value of test                       :    0.87
+
+Anderson-Darling statistic = A2       :    0.43
+p-value of test                       :    0.82
+
+Test on the sum of all N observations
+Number of degrees of freedom          :  130
+Chi-square statistic                  :  118.60
+p-value of test                       :    0.75
+
+-----------------------------------------------
+CPU time used                    :  00:00:25.96
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+smarsa_GCD test:
+-----------------------------------------------
+   N = 10,  n = 50000000,  r =  0,   s = 30
+
+
+-----------------------------------------------
+Test results for GCD values:
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.35
+p-value of test                       :    0.06
+
+Kolmogorov-Smirnov- statistic = D-    :   0.020
+p-value of test                       :    0.98
+
+Anderson-Darling statistic = A2       :    2.29
+p-value of test                       :    0.07
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 17430
+Chi-square statistic                  :17045.43
+p-value of test                       :    0.98
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:10.93
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r =  0,   s = 5,   L0 =   50,   L1 =   50
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   36
+ChiSquare statistic                   :   42.47
+p-value of test                       :    0.21
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   35
+ChiSquare statistic                   :   22.58
+p-value of test                       :    0.95
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   25
+ChiSquare statistic                   :   19.16
+p-value of test                       :    0.79
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   24
+ChiSquare statistic                   :   31.29
+p-value of test                       :    0.15
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   17
+ChiSquare statistic                   :   16.42
+p-value of test                       :    0.49
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:49.62
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r = 25,   s = 5,   L0 =   50,   L1 =   50
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :   36
+ChiSquare statistic                   :   30.76
+p-value of test                       :    0.72
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :   35
+ChiSquare statistic                   :   26.59
+p-value of test                       :    0.85
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :   25
+ChiSquare statistic                   :   24.21
+p-value of test                       :    0.51
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :   24
+ChiSquare statistic                   :   23.59
+p-value of test                       :    0.49
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   17
+ChiSquare statistic                   :    8.85
+p-value of test                       :    0.94
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:51.36
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r =  0,   s = 10,   L0 = 1000,   L1 = 1000
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :  146
+ChiSquare statistic                   :  146.23
+p-value of test                       :    0.48
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :  146
+ChiSquare statistic                   :  144.04
+p-value of test                       :    0.53
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :  500
+ChiSquare statistic                   :  529.77
+p-value of test                       :    0.17
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :  136
+ChiSquare statistic                   :  160.15
+p-value of test                       :    0.08
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   74
+ChiSquare statistic                   :   80.78
+p-value of test                       :    0.28
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:50.04
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r = 20,   s = 10,   L0 = 1000,   L1 = 1000
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :  146
+ChiSquare statistic                   :  134.23
+p-value of test                       :    0.75
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :  146
+ChiSquare statistic                   :  149.70
+p-value of test                       :    0.40
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          :  500
+ChiSquare statistic                   :  493.64
+p-value of test                       :    0.57
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :  136
+ChiSquare statistic                   :  161.81
+p-value of test                       :    0.06
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :   74
+ChiSquare statistic                   :   72.35
+p-value of test                       :    0.53
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:47.78
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r =  0,   s = 15,   L0 = 10000,   L1 = 10000
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :  384
+ChiSquare statistic                   :  378.45
+p-value of test                       :    0.57
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :  384
+ChiSquare statistic                   :  382.98
+p-value of test                       :    0.51
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          : 5000
+ChiSquare statistic                   : 5006.00
+p-value of test                       :    0.47
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :  378
+ChiSquare statistic                   :  374.40
+p-value of test                       :    0.54
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :  200
+ChiSquare statistic                   :  192.07
+p-value of test                       :    0.64
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:41.45
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+swalk_RandomWalk1 test:
+-----------------------------------------------
+   N =  1,  n = 1000000,  r = 15,   s = 15,   L0 = 10000,   L1 = 10000
+
+
+
+-----------------------------------------------
+Test on the values of the Statistic H
+
+Number of degrees of freedom          :  384
+ChiSquare statistic                   :  329.84
+p-value of test                       :    0.98
+
+
+-----------------------------------------------
+Test on the values of the Statistic M
+
+Number of degrees of freedom          :  384
+ChiSquare statistic                   :  414.77
+p-value of test                       :    0.13
+
+
+-----------------------------------------------
+Test on the values of the Statistic J
+
+Number of degrees of freedom          : 5000
+ChiSquare statistic                   : 4913.99
+p-value of test                       :    0.80
+
+
+-----------------------------------------------
+Test on the values of the Statistic R
+
+Number of degrees of freedom          :  378
+ChiSquare statistic                   :  335.46
+p-value of test                       :    0.94
+
+
+-----------------------------------------------
+Test on the values of the Statistic C
+
+Number of degrees of freedom          :  200
+ChiSquare statistic                   :  212.36
+p-value of test                       :    0.26
+
+
+-----------------------------------------------
+CPU time used                    :  00:00:41.61
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+scomp_LinearComp test:
+-----------------------------------------------
+   N =  1,  n = 400020,  r =  0,    s = 1
+
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   12
+Chi2 statistic for size of jumps      :   17.05
+p-value of test                       :    0.15
+
+
+-----------------------------------------------
+Normal statistic for number of jumps  :   -0.97
+p-value of test                       :    0.83
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:32.42
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+scomp_LinearComp test:
+-----------------------------------------------
+   N =  1,  n = 400020,  r = 29,    s = 1
+
+
+
+-----------------------------------------------
+Number of degrees of freedom          :   12
+Chi2 statistic for size of jumps      :   12.10
+p-value of test                       :    0.44
+
+
+-----------------------------------------------
+Normal statistic for number of jumps  :    0.91
+p-value of test                       :    0.18
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:31.37
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+scomp_LempelZiv test:
+-----------------------------------------------
+   N = 10,  n = 134217728,  r =  0,   s =   30,   k =   27
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    : 3.49e-3
+p-value of test                       :    0.9964
+
+Kolmogorov-Smirnov- statistic = D-    :    0.45
+p-value of test                       :    0.01
+
+Anderson-Darling statistic = A2       :    4.83
+p-value of test                       :  3.7e-3
+
+Tests on the sum of all N observations
+Standardized normal statistic         :    3.09
+p-value of test                       :  9.9e-4    *****
+
+Sample variance                       :    1.09
+p-value of test                       :    0.36
+
+-----------------------------------------------
+CPU time used                    :  00:01:30.51
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+scomp_LempelZiv test:
+-----------------------------------------------
+   N = 10,  n = 134217728,  r = 15,   s =   15,   k =   27
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.16
+p-value of test                       :    0.55
+
+Kolmogorov-Smirnov- statistic = D-    :    0.14
+p-value of test                       :    0.61
+
+Anderson-Darling statistic = A2       :    0.29
+p-value of test                       :    0.94
+
+Tests on the sum of all N observations
+Standardized normal statistic         :   -0.26
+p-value of test                       :    0.60
+
+Sample variance                       :    0.80
+p-value of test                       :    0.62
+
+-----------------------------------------------
+CPU time used                    :  00:01:29.42
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sspectral_Fourier3 test:
+-----------------------------------------------
+   N = 100000,  n = 16384,  r =  0,   s =    3,   k =   14
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.087
+p-value of test                       : 1.0e-27    *****
+
+Kolmogorov-Smirnov- statistic = D-    :   0.083
+p-value of test                       : 2.1e-25    *****
+
+Anderson-Darling statistic = A2       :  104.89
+p-value of test                       : 2.7e-47    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:52.20
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sspectral_Fourier3 test:
+-----------------------------------------------
+   N = 100000,  n = 16384,  r = 27,   s =    3,   k =   14
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.081
+p-value of test                       : 7.4e-24    *****
+
+Kolmogorov-Smirnov- statistic = D-    :   0.091
+p-value of test                       : 2.1e-30    *****
+
+Anderson-Darling statistic = A2       :  103.32
+p-value of test                       : 1.3e-46    *****
+
+-----------------------------------------------
+CPU time used                    :  00:00:51.26
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_LongestHeadRun test:
+-----------------------------------------------
+   N =  1,  n = 1000,  r =  0,   s = 3,   L = 10000020
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    8
+Chi-square statistic                  :    2.50
+p-value of test                       :    0.96
+
+-----------------------------------------------
+Global longest run of 1               :   32.00
+p-value of test                       :    0.50
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:08.78
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_LongestHeadRun test:
+-----------------------------------------------
+   N =  1,  n = 1000,  r = 27,   s = 3,   L = 10000020
+
+
+-----------------------------------------------
+Number of degrees of freedom          :    8
+Chi-square statistic                  :    3.41
+p-value of test                       :    0.91
+
+-----------------------------------------------
+Global longest run of 1               :   32.00
+p-value of test                       :    0.50
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:02:07.79
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_PeriodsInStrings test:
+-----------------------------------------------
+   N = 10,  n = 500000000,  r =  0,   s =   10
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.92
+p-value of test                       : 1.7e-11    *****
+
+Kolmogorov-Smirnov- statistic = D-    : 8.97e-4
+p-value of test                       :    0.9991    *****
+
+Anderson-Darling statistic = A2       :   22.35
+p-value of test                       : 4.1e-11    *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          :  200
+Chi-square statistic                  :   96.23
+p-value of test                       : 1 - 4.4e-11    *****
+
+-----------------------------------------------
+CPU time used                    :  00:03:04.42
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_PeriodsInStrings test:
+-----------------------------------------------
+   N = 10,  n = 500000000,  r = 20,   s =   10
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.81
+p-value of test                       :  7.7e-8    *****
+
+Kolmogorov-Smirnov- statistic = D-    : 2.30e-3
+p-value of test                       :    0.9977
+
+Anderson-Darling statistic = A2       :   15.11
+p-value of test                       :  6.9e-8    *****
+
+Test on the sum of all N observations
+Number of degrees of freedom          :  200
+Chi-square statistic                  :  110.86
+p-value of test                       : 1 -  4.7e-8    *****
+
+-----------------------------------------------
+CPU time used                    :  00:03:07.31
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingWeight2 test:
+-----------------------------------------------
+   N = 10,  n = 1000000000,  r =  0,   s = 3,   L = 1000000
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.28
+p-value of test                       :    0.17
+
+Kolmogorov-Smirnov- statistic = D-    :    0.23
+p-value of test                       :    0.30
+
+Anderson-Darling statistic = A2       :    1.28
+p-value of test                       :    0.24
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 10000
+Chi-square statistic                  : 9938.60
+p-value of test                       :    0.67
+
+-----------------------------------------------
+CPU time used                    :  00:01:24.50
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingWeight2 test:
+-----------------------------------------------
+   N = 10,  n = 1000000000,  r = 27,   s = 3,   L = 1000000
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.20
+p-value of test                       :    0.38
+
+Kolmogorov-Smirnov- statistic = D-    :    0.26
+p-value of test                       :    0.22
+
+Anderson-Darling statistic = A2       :    1.04
+p-value of test                       :    0.33
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 10000
+Chi-square statistic                  :10011.19
+p-value of test                       :    0.47
+
+-----------------------------------------------
+CPU time used                    :  00:01:27.13
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 1000000000,  r = 10,   s = 10,   L = 30
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.78
+p-value of test                       :    0.22
+
+-----------------------------------------------
+CPU time used                    :  00:01:41.29
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r = 10,   s = 10,   L = 300
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.23
+p-value of test                       :    0.41
+
+-----------------------------------------------
+CPU time used                    :  00:01:45.26
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingCorr test:
+-----------------------------------------------
+   N =  1,  n = 100000000,  r = 10,   s = 10,   L = 1200
+
+
+
+-----------------------------------------------
+Normal statistic                      :    0.28
+p-value of test                       :    0.39
+
+-----------------------------------------------
+CPU time used                    :  00:06:19.89
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N = 10,  n = 30000000,  r =  0,   s = 3,   L = 30,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :   0.091
+p-value of test                       :    0.80
+
+Kolmogorov-Smirnov- statistic = D-    :    0.26
+p-value of test                       :    0.21
+
+Anderson-Darling statistic = A2       :    0.78
+p-value of test                       :    0.49
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 4890
+Chi-square statistic                  : 4989.47
+p-value of test                       :    0.16
+
+-----------------------------------------------
+CPU time used                    :  00:02:40.60
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N = 10,  n = 30000000,  r = 27,   s = 3,   L = 30,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.27
+p-value of test                       :    0.19
+
+Kolmogorov-Smirnov- statistic = D-    :   0.025
+p-value of test                       :    0.97
+
+Anderson-Darling statistic = A2       :    1.26
+p-value of test                       :    0.25
+
+Test on the sum of all N observations
+Number of degrees of freedom          : 4890
+Chi-square statistic                  : 4739.76
+p-value of test                       :    0.94
+
+-----------------------------------------------
+CPU time used                    :  00:02:47.97
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 30000000,  r =  0,   s = 4,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 4117
+Chi-square statistic                  : 4118.25
+p-value of test                       :    0.49
+
+-----------------------------------------------
+CPU time used                    :  00:02:04.98
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 30000000,  r = 26,   s = 4,   L = 300,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 4117
+Chi-square statistic                  : 4119.99
+p-value of test                       :    0.48
+
+-----------------------------------------------
+CPU time used                    :  00:02:07.75
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r =  0,   s = 5,   L = 1200,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 11825
+Chi-square statistic                  :11878.84
+p-value of test                       :    0.36
+
+-----------------------------------------------
+CPU time used                    :  00:02:16.19
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_HammingIndep test:
+-----------------------------------------------
+   N =  1,  n = 10000000,  r = 25,   s = 5,   L = 1200,   d = 0
+
+
+
+Counters with expected numbers >= 10
+-----------------------------------------------
+Number of degrees of freedom          : 11825
+Chi-square statistic                  :11685.65
+p-value of test                       :    0.82
+
+-----------------------------------------------
+CPU time used                    :  00:02:26.65
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_Run test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r =  0,   s =    3
+
+
+-----------------------------------------------
+Total number of 1 runs:  2000000000
+
+Number of degrees of freedom          :   54
+Chi2 statistic for number of runs     :   12.21
+p-value of test                       : 1 - 4.3e-10    *****
+
+
+-----------------------------------------------
+Total number of bits:  7999991313
+
+Normal statistic for number of bits   :  -0.069
+p-value of test                       :    0.53
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:52.62
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_Run test:
+-----------------------------------------------
+   N =  1,  n = 2000000000,  r = 27,   s =    3
+
+
+-----------------------------------------------
+Total number of 1 runs:  2000000001
+
+Number of degrees of freedom          :   54
+Chi2 statistic for number of runs     :   16.42
+p-value of test                       : 1 -  1.7e-7    *****
+
+
+-----------------------------------------------
+Total number of bits:  8000021676
+
+Normal statistic for number of bits   :    0.17
+p-value of test                       :    0.43
+
+
+
+-----------------------------------------------
+CPU time used                    :  00:01:46.47
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000030,  r =  0,   s = 3,   d = 1
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.21
+p-value of test                       :    0.35
+
+Kolmogorov-Smirnov- statistic = D-    :    0.18
+p-value of test                       :    0.46
+
+Anderson-Darling statistic = A2       :    0.51
+p-value of test                       :    0.73
+
+Tests on the sum of all N observations
+Standardized normal statistic         :  -0.044
+p-value of test                       :    0.52
+
+Sample variance                       :    0.47
+p-value of test                       :    0.90
+
+-----------------------------------------------
+CPU time used                    :  00:01:51.54
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000029,  r =  0,   s = 3,   d = 3
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.30
+p-value of test                       :    0.14
+
+Kolmogorov-Smirnov- statistic = D-    :    0.29
+p-value of test                       :    0.15
+
+Anderson-Darling statistic = A2       :    1.73
+p-value of test                       :    0.13
+
+Tests on the sum of all N observations
+Standardized normal statistic         :   0.043
+p-value of test                       :    0.48
+
+Sample variance                       :    0.11
+p-value of test                       :    0.9995    *****
+
+-----------------------------------------------
+CPU time used                    :  00:01:22.06
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000030,  r = 27,   s = 3,   d = 1
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.19
+p-value of test                       :    0.45
+
+Kolmogorov-Smirnov- statistic = D-    :    0.34
+p-value of test                       :    0.07
+
+Anderson-Darling statistic = A2       :    0.96
+p-value of test                       :    0.38
+
+Tests on the sum of all N observations
+Standardized normal statistic         :    0.27
+p-value of test                       :    0.39
+
+Sample variance                       :    0.82
+p-value of test                       :    0.60
+
+-----------------------------------------------
+CPU time used                    :  00:01:49.38
+
+Generator state:
+
+
+
+
+***********************************************************
+HOST = Benyoussef, Linux
+
+MLCG a=62089911 seed=123 P=1 i=1
+
+
+sstring_AutoCor test:
+-----------------------------------------------
+   N = 10,  n = 1000000029,  r = 27,   s = 3,   d = 3
+
+
+-----------------------------------------------
+
+Kolmogorov-Smirnov+ statistic = D+    :    0.22
+p-value of test                       :    0.34
+
+Kolmogorov-Smirnov- statistic = D-    :    0.28
+p-value of test                       :    0.18
+
+Anderson-Darling statistic = A2       :    1.05
+p-value of test                       :    0.33
+
+Tests on the sum of all N observations
+Standardized normal statistic         :   0.051
+p-value of test                       :    0.48
+
+Sample variance                       :    0.22
+p-value of test                       :    0.9923
+
+-----------------------------------------------
+CPU time used                    :  00:01:12.50
+
+Generator state:
+
+
+
+
+
+========= Summary results of BigCrush =========
+
+ Version:          TestU01 1.2.3
+ Generator:        MLCG a=62089911 seed=123 P=1 i=1
+ Number of statistics:  153
+ Total CPU time:   03:36:38.26
+ The following tests gave p-values outside [0.001, 0.9990]:
+ (eps  means a value < 1.0e-300):
+ (eps1 means a value < 1.0e-15):
+
+       Test                          p-value
+ ----------------------------------------------
+  1  SerialOver, r = 0              1 - eps1
+  2  SerialOver, r = 22             1 - eps1
+  3  CollisionOver, t = 2           1 - eps1
+  4  CollisionOver, t = 2           1 - eps1
+  5  CollisionOver, t = 3           1 - eps1
+  6  CollisionOver, t = 3           1 - eps1
+  7  CollisionOver, t = 7           1 - eps1
+  8  CollisionOver, t = 7           1 - eps1
+  9  CollisionOver, t = 14          1 - eps1
+ 10  CollisionOver, t = 14          1 - eps1
+ 11  CollisionOver, t = 21          1 - 2.2e-13
+ 12  CollisionOver, t = 21          1 - 3.4e-13
+ 13  BirthdaySpacings, t = 2          eps  
+ 14  BirthdaySpacings, t = 3          eps  
+ 15  BirthdaySpacings, t = 4          eps  
+ 16  BirthdaySpacings, t = 7          eps  
+ 17  BirthdaySpacings, t = 7          eps  
+ 18  BirthdaySpacings, t = 8          eps  
+ 19  BirthdaySpacings, t = 8          eps  
+ 20  BirthdaySpacings, t = 16         eps  
+ 21  BirthdaySpacings, t = 16         eps  
+ 22  ClosePairs NP, t = 3             eps  
+ 22  ClosePairs mNP, t = 3            eps  
+ 22  ClosePairs mNP1, t = 3           eps  
+ 22  ClosePairs mNP2, t = 3           eps  
+ 22  ClosePairs NJumps, t = 3       1 - eps1
+ 23  ClosePairs NP, t = 5             eps  
+ 23  ClosePairs mNP, t = 5            eps  
+ 23  ClosePairs mNP1, t = 5           eps  
+ 23  ClosePairs NJumps, t = 5       1 - eps1
+ 24  ClosePairs NP, t = 9          3.2e-157
+ 24  ClosePairs mNP, t = 9         3.2e-157
+ 24  ClosePairs mNP1, t = 9           eps  
+ 24  ClosePairs NJumps, t = 9       1 - eps1
+ 25  ClosePairs NP, t = 16          1.8e-79
+ 25  ClosePairs mNP, t = 16         1.8e-79
+ 25  ClosePairs mNP1, t = 16          eps  
+ 25  ClosePairs NJumps, t = 16      1 - eps1
+ 30  CouponCollector, r = 0         1.2e-11
+ 31  CouponCollector, r = 10        3.3e-12
+ 32  CouponCollector, r = 20        5.2e-12
+ 33  CouponCollector, r = 27        2.1e-11
+ 34  Gap, r = 0                       eps  
+ 35  Gap, r = 25                      eps  
+ 36  Gap, r = 0                       eps  
+ 37  Gap, r = 20                      eps  
+ 39  Run, r = 15                    1 -  5.5e-5
+ 41  Permutation, t = 5             1 -  1.2e-6
+ 42  Permutation, t = 7               eps  
+ 43  Permutation, t = 10            1 - 2.2e-10
+ 46  MaxOft, t = 8                  1 - eps1
+ 47  MaxOft, t = 16                 1 - eps1
+ 48  MaxOft, t = 24                 1 - eps1
+ 49  MaxOft, t = 32                 1 - eps1
+ 62  WeightDistrib, r = 0            6.1e-5
+ 63  WeightDistrib, r = 10           3.1e-8
+ 65  SumCollector                     eps  
+ 82  LempelZiv, r = 0                9.9e-4
+ 84  Fourier3, r = 0                2.7e-47
+ 85  Fourier3, r = 27               1.3e-46
+ 88  PeriodsInStrings, r = 0        1 - 4.4e-11
+ 89  PeriodsInStrings, r = 20       1 -  4.7e-8
+ 101  Run of bits, r = 0             1 - 4.3e-10
+ 102  Run of bits, r = 27            1 -  1.7e-7
+ ----------------------------------------------
+ All other tests were passed
+
+
+
+PVALS	SerialOver, r = 0=1	SerialOver, r = 22=1	CollisionOver, t = 2=1	CollisionOver, t = 2=1	CollisionOver, t = 3=1	CollisionOver, t = 3=1	CollisionOver, t = 7=1	CollisionOver, t = 7=1	CollisionOver, t = 14=1	CollisionOver, t = 14=1	CollisionOver, t = 21=1	CollisionOver, t = 21=1	BirthdaySpacings, t = 2=0	BirthdaySpacings, t = 3=0	BirthdaySpacings, t = 4=0	BirthdaySpacings, t = 7=0	BirthdaySpacings, t = 7=0	BirthdaySpacings, t = 8=0	BirthdaySpacings, t = 8=0	BirthdaySpacings, t = 16=0	BirthdaySpacings, t = 16=0	ClosePairs NP, t = 3=0	ClosePairs mNP, t = 3=0	ClosePairs mNP1, t = 3=0	ClosePairs mNP2, t = 3=0	ClosePairs NJumps, t = 3=1	ClosePairs mNP2S, t = 3=-1	ClosePairs NP, t = 5=1.435e-312	ClosePairs mNP, t = 5=1.435e-312	ClosePairs mNP1, t = 5=0	ClosePairs mNP2, t = 5=-1	ClosePairs NJumps, t = 5=1	ClosePairs mNP2S, t = 5=-1	ClosePairs NP, t = 9=3.239e-157	ClosePairs mNP, t = 9=3.239e-157	ClosePairs mNP1, t = 9=0	ClosePairs mNP2, t = 9=-1	ClosePairs NJumps, t = 9=1	ClosePairs mNP2S, t = 9=-1	ClosePairs NP, t = 16=1.83e-79	ClosePairs mNP, t = 16=1.83e-79	ClosePairs mNP1, t = 16=0	ClosePairs mNP2, t = 16=-1	ClosePairs NJumps, t = 16=1	ClosePairs mNP2S, t = 16=-1	SimpPoker, r = 0=0.1057	SimpPoker, r = 27=0.2944	SimpPoker, r = 0=0.8811	SimpPoker, r = 25=0.08734	CouponCollector, r = 0=1.185e-11	CouponCollector, r = 10=3.342e-12	CouponCollector, r = 20=5.173e-12	CouponCollector, r = 27=2.088e-11	Gap, r = 0=0	Gap, r = 25=0	Gap, r = 0=0	Gap, r = 20=0	Run, r = 0=0.2684	Run, r = 15=0.9999	Permutation, t = 3=0.9393	Permutation, t = 5=1	Permutation, t = 7=0	Permutation, t = 10=1	CollisionPermut, r = 0=0.4476	CollisionPermut, r = 10=0.6401	MaxOft, t = 8=1	MaxOft AD, t = 8=0.1294	MaxOft, t = 16=1	MaxOft AD, t = 16=0.7198	MaxOft, t = 24=1	MaxOft AD, t = 24=0.4579	MaxOft, t = 32=1	MaxOft AD, t = 32=0.8259	SampleProd, t = 8=0.02179	SampleProd, t = 16=0.4895	SampleProd, t = 24=0.7283	SampleMean, r = 0=0.5552	SampleMean, r = 10=0.7717	SampleCorr, k = 1=0.6837	SampleCorr, k = 2=0.5903	AppearanceSpacings, r = 0=0.2417	AppearanceSpacings, r = 27=0.2818	WeightDistrib, r = 0=0.065	WeightDistrib, r = 20=0.04869	WeightDistrib, r = 28=0.2869	WeightDistrib, r = 0=6.145e-05	WeightDistrib, r = 10=3.146e-08	WeightDistrib, r = 26=0.03006	SumCollector=0	MatrixRank, L=30, r=0=0.1805	MatrixRank, L=30, r=26=0.7998	MatrixRank, L=1000, r=0=0.2792	MatrixRank, L=1000, r=26=0.1775	MatrixRank, L=5000=0.8539	MatrixRank, L=5000=0.7078	Savir2=0.7539	GCD=0.9808	RandomWalk1 H (L=50, r=0)=0.2122	RandomWalk1 M (L=50, r=0)=0.9481	RandomWalk1 J (L=50, r=0)=0.7894	RandomWalk1 R (L=50, r=0)=0.1457	RandomWalk1 C (L=50, r=0)=0.4946	RandomWalk1 H (L=50, r=25)=0.7159	RandomWalk1 M (L=50, r=25)=0.8455	RandomWalk1 J (L=50, r=25)=0.5072	RandomWalk1 R (L=50, r=25)=0.485	RandomWalk1 C (L=50, r=25)=0.9449	RandomWalk1 H (L=1000, r=0)=0.4792	RandomWalk1 M (L=1000, r=0)=0.5305	RandomWalk1 J (L=1000, r=0)=0.1725	RandomWalk1 R (L=1000, r=0)=0.07704	RandomWalk1 C (L=1000, r=0)=0.2757	RandomWalk1 H (L=1000, r=20)=0.7483	RandomWalk1 M (L=1000, r=20)=0.4	RandomWalk1 J (L=1000, r=20)=0.5718	RandomWalk1 R (L=1000, r=20)=0.06483	RandomWalk1 C (L=1000, r=20)=0.5325	RandomWalk1 H (L=10000, r=0)=0.5703	RandomWalk1 M (L=10000, r=0)=0.5051	RandomWalk1 J (L=10000, r=0)=0.4734	RandomWalk1 R (L=10000, r=0)=0.5426	RandomWalk1 C (L=10000, r=0)=0.6438	RandomWalk1 H (L=10000, r=15)=0.9788	RandomWalk1 M (L=10000, r=15)=0.1344	RandomWalk1 J (L=10000, r=15)=0.8047	RandomWalk1 R (L=10000, r=15)=0.9435	RandomWalk1 C (L=10000, r=15)=0.2615	LinearComp, r = 0=0.8345	LinearComp, r = 0=0.1478	LinearComp, r = 29=0.1824	LinearComp, r = 0=0.438	LempelZiv, r = 0=0.0009942	LempelZiv, r = 15=0.6008	Fourier3, r = 0=2.683e-47	Fourier3, r = 27=1.298e-46	LongestHeadRun, r = 0=0.9615	LongestHeadRun, r = 0=0.5	LongestHeadRun, r = 27=0.9059	LongestHeadRun, r = 27=0.5	PeriodsInStrings, r = 0=1	PeriodsInStrings, r = 20=1	HammingWeight2, r = 0=0.6665	HammingWeight2, r = 27=0.4666	HammingCorr, L = 30=0.2187	HammingCorr, L = 300=0.4093	HammingCorr, L = 1200=0.388	HammingIndep, L=30, r=0=0.1573	HammingIndep, L=30, r=27=0.9368	HammingIndep, L=300, r=0=0.4916	HammingIndep, L=300, r=26=0.4839	HammingIndep, L=1200, r=0=0.3617	HammingIndep, L=1200, r=25=0.8174	Run of bits, r = 0=1	Run of bits, r = 0=0.5274	Run of bits, r = 27=1	Run of bits, r = 27=0.432	AutoCor, d=1, r=0=0.5177	AutoCor, d=3, r=0=0.4828	AutoCor, d=1, r=27=0.3921	AutoCor, d=3, r=27=0.4796

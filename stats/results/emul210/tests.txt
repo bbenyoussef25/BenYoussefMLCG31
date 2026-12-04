@@ -1,0 +1,67 @@
+Growth comparison: serial (n = 20), serialb (n = 20), leap (n = 20), block (n = 20), mrg (n = 20)
+Array 128x128x128, P = 16
+
+serial  T_conf = 11.1304 +- 0.0408 d | t50 = 9.1448 +- 0.0167 d | t90 = 9.8937 +- 0.0177 d | R = 29.301 +- 0.044 | max draws/proc = 61597560 | block overruns = 0
+serialb T_conf = 11.1187 +- 0.0324 d | t50 = 9.1427 +- 0.0121 d | t90 = 9.8902 +- 0.0136 d | R = 29.288 +- 0.036 | max draws/proc = 61549133 | block overruns = 0
+leap    T_conf = 11.1067 +- 0.0442 d | t50 = 9.1347 +- 0.0181 d | t90 = 9.8805 +- 0.0198 d | R = 29.281 +- 0.048 | max draws/proc = 4311662 | block overruns = 0
+block   T_conf = 11.1379 +- 0.0401 d | t50 = 9.1383 +- 0.0113 d | t90 = 9.8863 +- 0.0125 d | R = 29.315 +- 0.054 | max draws/proc = 4321719 | block overruns = 0
+mrg     T_conf = 11.1313 +- 0.0327 d | t50 = 9.1387 +- 0.0134 d | t90 = 9.8886 +- 0.0139 d | R = 29.306 +- 0.045 | max draws/proc = 4302971 | block overruns = 0
+
+serial vs serialb Tc  : diff = +0.0117 d (SE 0.0117), Welch p = 0.323, KS p = 0.832, TOST(+-0.1112 d) p = 1.7e-10
+serial vs serialb t50 : diff = +0.0021 d (SE 0.0046), Welch p = 0.650, KS p = 0.571, TOST(+-0.0914 d) p = 1.7e-20
+serial vs serialb t90 : diff = +0.0035 d (SE 0.0050), Welch p = 0.483, KS p = 0.832, TOST(+-0.0989 d) p = 1.4e-20
+leap   vs serialb Tc  : diff = -0.0121 d (SE 0.0123), Welch p = 0.331, KS p = 0.571, TOST(+-0.1112 d) p = 8.4e-10
+leap   vs serialb t50 : diff = -0.0080 d (SE 0.0049), Welch p = 0.108, KS p = 0.081, TOST(+-0.0914 d) p = 1.1e-20
+leap   vs serialb t90 : diff = -0.0096 d (SE 0.0054), Welch p = 0.083, KS p = 0.034, TOST(+-0.0989 d) p = 1.2e-20
+block  vs serialb Tc  : diff = +0.0192 d (SE 0.0115), Welch p = 0.105, KS p = 0.571, TOST(+-0.1112 d) p = 8.1e-10
+block  vs serialb t50 : diff = -0.0044 d (SE 0.0037), Welch p = 0.244, KS p = 0.571, TOST(+-0.0914 d) p = 5.5e-26
+block  vs serialb t90 : diff = -0.0038 d (SE 0.0041), Welch p = 0.361, KS p = 0.571, TOST(+-0.0989 d) p = 2.5e-25
+mrg    vs serialb Tc  : diff = +0.0125 d (SE 0.0103), Welch p = 0.231, KS p = 0.571, TOST(+-0.1112 d) p = 5.4e-12
+mrg    vs serialb t50 : diff = -0.0040 d (SE 0.0040), Welch p = 0.326, KS p = 0.571, TOST(+-0.0914 d) p = 1.6e-24
+mrg    vs serialb t90 : diff = -0.0016 d (SE 0.0043), Welch p = 0.721, KS p = 0.571, TOST(+-0.0989 d) p = 2.7e-24
+serial vs leap   Tc  : diff = +0.0237 d (SE 0.0135), Welch p = 0.086, KS p = 0.081, TOST(+-0.1112 d) p = 6.1e-08
+serial vs leap   t50 : diff = +0.0101 d (SE 0.0055), Welch p = 0.073, KS p = 0.336, TOST(+-0.0914 d) p = 1.4e-17
+serial vs leap   t90 : diff = +0.0132 d (SE 0.0060), Welch p = 0.033, KS p = 0.081, TOST(+-0.0989 d) p = 3.6e-17
+serial vs block  Tc  : diff = -0.0075 d (SE 0.0128), Welch p = 0.561, KS p = 0.983, TOST(+-0.1112 d) p = 4.2e-10
+serial vs block  t50 : diff = +0.0065 d (SE 0.0045), Welch p = 0.159, KS p = 0.175, TOST(+-0.0914 d) p = 1.1e-19
+serial vs block  t90 : diff = +0.0074 d (SE 0.0049), Welch p = 0.139, KS p = 0.336, TOST(+-0.0989 d) p = 6.1e-20
+serial vs mrg    Tc  : diff = -0.0008 d (SE 0.0117), Welch p = 0.943, KS p = 0.983, TOST(+-0.1112 d) p = 1.3e-11
+serial vs mrg    t50 : diff = +0.0061 d (SE 0.0048), Welch p = 0.209, KS p = 0.571, TOST(+-0.0914 d) p = 7.2e-20
+serial vs mrg    t90 : diff = +0.0051 d (SE 0.0050), Welch p = 0.318, KS p = 0.832, TOST(+-0.0989 d) p = 2.4e-20
+leap   vs block  Tc  : diff = -0.0313 d (SE 0.0133), Welch p = 0.025, KS p = 0.081, TOST(+-0.1112 d) p = 3e-07
+leap   vs block  t50 : diff = -0.0037 d (SE 0.0048), Welch p = 0.448, KS p = 0.571, TOST(+-0.0914 d) p = 7.5e-20
+leap   vs block  t90 : diff = -0.0058 d (SE 0.0052), Welch p = 0.278, KS p = 0.175, TOST(+-0.0989 d) p = 6e-20
+leap   vs mrg    Tc  : diff = -0.0246 d (SE 0.0123), Welch p = 0.053, KS p = 0.081, TOST(+-0.1112 d) p = 1.7e-08
+leap   vs mrg    t50 : diff = -0.0040 d (SE 0.0050), Welch p = 0.428, KS p = 0.175, TOST(+-0.0914 d) p = 2.7e-20
+leap   vs mrg    t90 : diff = -0.0081 d (SE 0.0054), Welch p = 0.146, KS p = 0.081, TOST(+-0.0989 d) p = 1.6e-20
+block  vs mrg    Tc  : diff = +0.0067 d (SE 0.0116), Welch p = 0.568, KS p = 0.983, TOST(+-0.1112 d) p = 3.7e-11
+block  vs mrg    t50 : diff = -0.0004 d (SE 0.0039), Welch p = 0.926, KS p = 0.832, TOST(+-0.0914 d) p = 4.1e-24
+block  vs mrg    t90 : diff = -0.0023 d (SE 0.0042), Welch p = 0.593, KS p = 0.832, TOST(+-0.0989 d) p = 8.2e-25
+
+Isotropy (pooled over replicates; chi^2 with 5 df against equal counts)
+serial  division:  fractions E,N,W,S,U,D = 0.1669 0.1666 0.1667 0.1666 0.1668 0.1663  chi2 = 52.2, p = 4.96e-10; per-run p<0.05 in 55% of runs (KS vs U: p = 1.74e-11)
+serial  migration: fractions E,N,W,S,U,D = 0.1679 0.1665 0.1677 0.1663 0.1659 0.1656  chi2 = 12554.2, p = 0; per-run p<0.05 in 100% of runs (KS vs U: p = 0)
+serialb division:  fractions E,N,W,S,U,D = 0.1668 0.1667 0.1666 0.1666 0.1665 0.1667  chi2 = 14.5, p = 0.0129; per-run p<0.05 in 40% of runs (KS vs U: p = 9.25e-06)
+serialb migration: fractions E,N,W,S,U,D = 0.1679 0.1665 0.1677 0.1663 0.1657 0.1658  chi2 = 12784.1, p = 0; per-run p<0.05 in 100% of runs (KS vs U: p = 0)
+leap    division:  fractions E,N,W,S,U,D = 0.1669 0.1667 0.1665 0.1667 0.1666 0.1666  chi2 = 21.9, p = 0.000549; per-run p<0.05 in 45% of runs (KS vs U: p = 0.000143)
+leap    migration: fractions E,N,W,S,U,D = 0.1679 0.1663 0.1677 0.1665 0.1657 0.1658  chi2 = 12505.7, p = 0; per-run p<0.05 in 100% of runs (KS vs U: p = 0)
+block   division:  fractions E,N,W,S,U,D = 0.1667 0.1668 0.1668 0.1665 0.1666 0.1666  chi2 = 27.2, p = 5.23e-05; per-run p<0.05 in 40% of runs (KS vs U: p = 2.89e-08)
+block   migration: fractions E,N,W,S,U,D = 0.1677 0.1666 0.1679 0.1662 0.1657 0.1658  chi2 = 12854.7, p = 0; per-run p<0.05 in 100% of runs (KS vs U: p = 0)
+mrg     division:  fractions E,N,W,S,U,D = 0.1666 0.1667 0.1669 0.1666 0.1664 0.1667  chi2 = 37.5, p = 4.66e-07; per-run p<0.05 in 50% of runs (KS vs U: p = 4.21e-07)
+mrg     migration: fractions E,N,W,S,U,D = 0.1677 0.1664 0.1679 0.1664 0.1656 0.1659  chi2 = 12906.3, p = 0; per-run p<0.05 in 100% of runs (KS vs U: p = 0)
+
+Between-arm comparison of direction fractions (replicate level, Kruskal-Wallis, arms: serialb, leap, block, mrg)
+div: p per direction E,N,W,S,U,D = 0.0508 0.577 0.0462 0.466 0.155 0.379; Bonferroni-adjusted min p = 0.277
+mig: p per direction E,N,W,S,U,D = 0.224 0.191 0.215 0.198 0.379 0.731; Bonferroni-adjusted min p = 1
+
+Anisotropy contrasts (mean over runs, percent): horizontal x vs y, horizontal vs vertical
+serial  div: x/y excess = +0.103 +- 0.184 %, horizontal/vertical excess = +0.112 +- 0.151 %
+serial  mig: x/y excess = +0.858 +- 0.040 %, horizontal/vertical excess = +0.802 +- 0.043 %
+serialb div: x/y excess = +0.034 +- 0.180 %, horizontal/vertical excess = +0.064 +- 0.131 %
+serialb mig: x/y excess = +0.865 +- 0.037 %, horizontal/vertical excess = +0.817 +- 0.031 %
+leap    div: x/y excess = +0.032 +- 0.151 %, horizontal/vertical excess = +0.068 +- 0.187 %
+leap    mig: x/y excess = +0.855 +- 0.044 %, horizontal/vertical excess = +0.811 +- 0.025 %
+block   div: x/y excess = +0.059 +- 0.162 %, horizontal/vertical excess = +0.074 +- 0.159 %
+block   mig: x/y excess = +0.859 +- 0.048 %, horizontal/vertical excess = +0.818 +- 0.035 %
+mrg     div: x/y excess = +0.069 +- 0.192 %, horizontal/vertical excess = +0.099 +- 0.148 %
+mrg     mig: x/y excess = +0.861 +- 0.054 %, horizontal/vertical excess = +0.825 +- 0.043 %

@@ -1,0 +1,19 @@
+ This is the parallel simulation with a 
+ 128 by 128 by 128 3D global cellular array on   1
+ processors using the SLAB decomposition:
+
+
+ For Node            0  We Got These Times in Seconds:
+ 1) The CPU Time is:    32.760558969000002     
+
+ 2) The Communication Time is:   0.20298396299997840     
+
+ Parallel simulation ended with the following:
+ 1) Number of Iterations =         1333
+ 2) Number of Days =    11.1083336    
+ 3) Total Confluence (in %) =   0.999990463    
+ 4) Population Average Speed =    9.05999696E-06
+ Crossers into occupied sites =            0    final cells =      2097132
+ RNG arm = leap, replicate = 0, P = 1
+ Draws per rank: min = 61380175, max = 61380175, total = 61380175
+ R = total draws / sites =   29.268

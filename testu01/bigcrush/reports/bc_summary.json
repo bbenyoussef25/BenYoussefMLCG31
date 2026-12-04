@@ -1,0 +1,2940 @@
+{
+"62089911|16": {
+"a": "62089911",
+"P": 16,
+"i": 16,
+"seed": "123",
+"cpu": "03:40:09.57",
+"nstat": 155,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+2,
+"SerialOver, r = 22",
+"1 \u2212 eps1",
+1.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 4.0e-10",
+0.9999999996
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 3.2e-15",
+0.9999999999999968
+],
+[
+11,
+"CollisionOver, t = 21",
+"1 \u2212 eps1",
+1.0
+],
+[
+12,
+"CollisionOver, t = 21",
+"1 \u2212 eps1",
+1.0
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"3.6e-24",
+3.6e-24
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs mNP2, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs mNP2S, t = 16",
+"eps",
+0.0
+],
+[
+28,
+"SimpPoker, r = 0",
+"5.3e-4",
+0.00053
+],
+[
+30,
+"CouponCollector, r = 0",
+"2.8e-7",
+2.8e-07
+],
+[
+31,
+"CouponCollector, r = 10",
+"9.8e-7",
+9.8e-07
+],
+[
+32,
+"CouponCollector, r = 20",
+"3.8e-7",
+3.8e-07
+],
+[
+33,
+"CouponCollector, r = 27",
+"7.9e-7",
+7.9e-07
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+38,
+"Run, r = 0",
+"0.9994",
+0.9994
+],
+[
+39,
+"Run, r = 15",
+"0.9998",
+0.9998
+],
+[
+40,
+"Permutation, t = 3",
+"1.6e-4",
+0.00016
+],
+[
+41,
+"Permutation, t = 5",
+"1 \u2212 7.9e-7",
+0.99999921
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"eps",
+0.0
+],
+[
+44,
+"CollisionPermut, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+45,
+"CollisionPermut, r = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+46,
+"MaxOft, t = 8",
+"1 \u2212 1.9e-5",
+0.999981
+],
+[
+47,
+"MaxOft, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+48,
+"MaxOft, t = 24",
+"1 \u2212 eps1",
+1.0
+],
+[
+49,
+"MaxOft, t = 32",
+"1 \u2212 eps1",
+1.0
+],
+[
+59,
+"WeightDistrib, r = 0",
+"eps",
+0.0
+],
+[
+60,
+"WeightDistrib, r = 20",
+"4.8e-13",
+4.8e-13
+],
+[
+61,
+"WeightDistrib, r = 28",
+"1.1e-12",
+1.1e-12
+],
+[
+62,
+"WeightDistrib, r = 0",
+"1.5e-8",
+1.5e-08
+],
+[
+63,
+"WeightDistrib, r = 10",
+"1.7e-11",
+1.7e-11
+],
+[
+64,
+"WeightDistrib, r = 26",
+"3.7e-4",
+0.00037
+],
+[
+65,
+"SumCollector",
+"eps",
+0.0
+],
+[
+84,
+"Fourier3, r = 0",
+"4.1e-39",
+4.1e-39
+],
+[
+85,
+"Fourier3, r = 27",
+"1.5e-40",
+1.5e-40
+],
+[
+88,
+"PeriodsInStrings, r = 0",
+"1 \u2212 2.6e-9",
+0.9999999974
+],
+[
+89,
+"PeriodsInStrings, r = 20",
+"1 \u2212 3.1e-8",
+0.999999969
+],
+[
+92,
+"HammingCorr, L = 30",
+"2.1e-5",
+2.1e-05
+],
+[
+101,
+"Run of bits, r = 0",
+"8.4e-6",
+8.4e-06
+],
+[
+102,
+"Run of bits, r = 27",
+"2.2e-4",
+0.00022
+]
+]
+},
+"16807|1": {
+"a": "16807",
+"P": 1,
+"i": 1,
+"seed": "123",
+"cpu": "03:35:45.07",
+"nstat": 153,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"eps",
+0.0
+],
+[
+2,
+"SerialOver, r = 22",
+"eps",
+0.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+11,
+"CollisionOver, t = 21",
+"0.9999",
+0.9999
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+30,
+"CouponCollector, r = 0",
+"eps",
+0.0
+],
+[
+31,
+"CouponCollector, r = 10",
+"eps",
+0.0
+],
+[
+32,
+"CouponCollector, r = 20",
+"eps",
+0.0
+],
+[
+33,
+"CouponCollector, r = 27",
+"eps",
+0.0
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+44,
+"CollisionPermut, r = 0",
+"eps",
+0.0
+],
+[
+45,
+"CollisionPermut, r = 10",
+"eps",
+0.0
+],
+[
+46,
+"MaxOft, t = 8",
+"eps",
+0.0
+],
+[
+47,
+"MaxOft, t = 16",
+"eps",
+0.0
+],
+[
+48,
+"MaxOft, t = 24",
+"eps",
+0.0
+],
+[
+49,
+"MaxOft, t = 32",
+"eps",
+0.0
+],
+[
+59,
+"WeightDistrib, r = 0",
+"3.5e-7",
+3.5e-07
+],
+[
+60,
+"WeightDistrib, r = 20",
+"4.1e-4",
+0.00041
+],
+[
+63,
+"WeightDistrib, r = 10",
+"7.2e-4",
+0.00072
+],
+[
+65,
+"SumCollector",
+"8.6e-6",
+8.6e-06
+],
+[
+73,
+"GCD",
+"1.8e-5",
+1.8e-05
+],
+[
+83,
+"LempelZiv, r = 15",
+"1 \u2212 eps1",
+1.0
+],
+[
+84,
+"Fourier3, r = 0",
+"eps",
+0.0
+],
+[
+85,
+"Fourier3, r = 27",
+"eps",
+0.0
+],
+[
+88,
+"PeriodsInStrings, r = 0",
+"1 \u2212 9.9e-11",
+0.999999999901
+],
+[
+89,
+"PeriodsInStrings, r = 20",
+"1 \u2212 3.9e-10",
+0.99999999961
+],
+[
+104,
+"AutoCor, d=3, r=0",
+"1 \u2212 6.3e-9",
+0.9999999937
+],
+[
+106,
+"AutoCor, d=3, r=27",
+"1 \u2212 2.0e-9",
+0.999999998
+]
+]
+},
+"48271|1": {
+"a": "48271",
+"P": 1,
+"i": 1,
+"seed": "123",
+"cpu": "03:35:54.10",
+"nstat": 153,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+2,
+"SerialOver, r = 22",
+"1 \u2212 eps1",
+1.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+11,
+"CollisionOver, t = 21",
+"1.9e-90",
+1.9e-90
+],
+[
+12,
+"CollisionOver, t = 21",
+"1.2e-91",
+1.2e-91
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+30,
+"CouponCollector, r = 0",
+"eps",
+0.0
+],
+[
+31,
+"CouponCollector, r = 10",
+"eps",
+0.0
+],
+[
+32,
+"CouponCollector, r = 20",
+"eps",
+0.0
+],
+[
+33,
+"CouponCollector, r = 27",
+"eps",
+0.0
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+44,
+"CollisionPermut, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+45,
+"CollisionPermut, r = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+46,
+"MaxOft, t = 8",
+"eps",
+0.0
+],
+[
+47,
+"MaxOft, t = 16",
+"eps",
+0.0
+],
+[
+48,
+"MaxOft, t = 24",
+"eps",
+0.0
+],
+[
+48,
+"MaxOft AD, t = 24",
+"1.3e-5",
+1.3e-05
+],
+[
+49,
+"MaxOft, t = 32",
+"eps",
+0.0
+],
+[
+59,
+"WeightDistrib, r = 0",
+"2.4e-7",
+2.4e-07
+],
+[
+61,
+"WeightDistrib, r = 28",
+"5.8e-4",
+0.00058
+],
+[
+62,
+"WeightDistrib, r = 0",
+"2.1e-6",
+2.1e-06
+],
+[
+63,
+"WeightDistrib, r = 10",
+"3.6e-8",
+3.6e-08
+],
+[
+64,
+"WeightDistrib, r = 26",
+"4.3e-4",
+0.00043
+],
+[
+65,
+"SumCollector",
+"1.4e-13",
+1.4e-13
+],
+[
+83,
+"LempelZiv, r = 15",
+"1 \u2212 eps1",
+1.0
+],
+[
+84,
+"Fourier3, r = 0",
+"2.1e-41",
+2.1e-41
+],
+[
+85,
+"Fourier3, r = 27",
+"4.7e-50",
+4.7e-50
+],
+[
+88,
+"PeriodsInStrings, r = 0",
+"1 \u2212 9.7e-12",
+0.9999999999903
+],
+[
+89,
+"PeriodsInStrings, r = 20",
+"1 \u2212 1.6e-13",
+0.99999999999984
+]
+]
+},
+"62089911|1": {
+"a": "62089911",
+"P": 1,
+"i": 1,
+"seed": "123",
+"cpu": "03:36:38.26",
+"nstat": 153,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+2,
+"SerialOver, r = 22",
+"1 \u2212 eps1",
+1.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+11,
+"CollisionOver, t = 21",
+"1 \u2212 2.2e-13",
+0.99999999999978
+],
+[
+12,
+"CollisionOver, t = 21",
+"1 \u2212 3.4e-13",
+0.99999999999966
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+30,
+"CouponCollector, r = 0",
+"1.2e-11",
+1.2e-11
+],
+[
+31,
+"CouponCollector, r = 10",
+"3.3e-12",
+3.3e-12
+],
+[
+32,
+"CouponCollector, r = 20",
+"5.2e-12",
+5.2e-12
+],
+[
+33,
+"CouponCollector, r = 27",
+"2.1e-11",
+2.1e-11
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+39,
+"Run, r = 15",
+"1 \u2212 5.5e-5",
+0.999945
+],
+[
+41,
+"Permutation, t = 5",
+"1 \u2212 1.2e-6",
+0.9999988
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"1 \u2212 2.2e-10",
+0.99999999978
+],
+[
+46,
+"MaxOft, t = 8",
+"1 \u2212 eps1",
+1.0
+],
+[
+47,
+"MaxOft, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+48,
+"MaxOft, t = 24",
+"1 \u2212 eps1",
+1.0
+],
+[
+49,
+"MaxOft, t = 32",
+"1 \u2212 eps1",
+1.0
+],
+[
+62,
+"WeightDistrib, r = 0",
+"6.1e-5",
+6.1e-05
+],
+[
+63,
+"WeightDistrib, r = 10",
+"3.1e-8",
+3.1e-08
+],
+[
+65,
+"SumCollector",
+"eps",
+0.0
+],
+[
+82,
+"LempelZiv, r = 0",
+"9.9e-4",
+0.00099
+],
+[
+84,
+"Fourier3, r = 0",
+"2.7e-47",
+2.7e-47
+],
+[
+85,
+"Fourier3, r = 27",
+"1.3e-46",
+1.3e-46
+],
+[
+88,
+"PeriodsInStrings, r = 0",
+"1 \u2212 4.4e-11",
+0.999999999956
+],
+[
+89,
+"PeriodsInStrings, r = 20",
+"1 \u2212 4.7e-8",
+0.999999953
+],
+[
+101,
+"Run of bits, r = 0",
+"1 \u2212 4.3e-10",
+0.99999999957
+],
+[
+102,
+"Run of bits, r = 27",
+"1 \u2212 1.7e-7",
+0.99999983
+]
+]
+},
+"62089911|256": {
+"a": "62089911",
+"P": 256,
+"i": 256,
+"seed": "123",
+"cpu": "03:38:40.73",
+"nstat": 153,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+2,
+"SerialOver, r = 22",
+"1 \u2212 eps1",
+1.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+11,
+"CollisionOver, t = 21",
+"1 \u2212 eps1",
+1.0
+],
+[
+12,
+"CollisionOver, t = 21",
+"1 \u2212 eps1",
+1.0
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+30,
+"CouponCollector, r = 0",
+"5.6e-15",
+5.6e-15
+],
+[
+31,
+"CouponCollector, r = 10",
+"7.3e-14",
+7.3e-14
+],
+[
+32,
+"CouponCollector, r = 20",
+"1.5e-14",
+1.5e-14
+],
+[
+33,
+"CouponCollector, r = 27",
+"8.4e-14",
+8.4e-14
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+41,
+"Permutation, t = 5",
+"1 \u2212 8.6e-8",
+0.999999914
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+46,
+"MaxOft, t = 8",
+"1 \u2212 eps1",
+1.0
+],
+[
+47,
+"MaxOft, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+48,
+"MaxOft, t = 24",
+"1 \u2212 eps1",
+1.0
+],
+[
+49,
+"MaxOft, t = 32",
+"1 \u2212 eps1",
+1.0
+],
+[
+49,
+"MaxOft AD, t = 32",
+"2.7e-5",
+2.7e-05
+],
+[
+59,
+"WeightDistrib, r = 0",
+"eps",
+0.0
+],
+[
+60,
+"WeightDistrib, r = 20",
+"5.2e-11",
+5.2e-11
+],
+[
+61,
+"WeightDistrib, r = 28",
+"3.4e-11",
+3.4e-11
+],
+[
+62,
+"WeightDistrib, r = 0",
+"eps",
+0.0
+],
+[
+63,
+"WeightDistrib, r = 10",
+"eps",
+0.0
+],
+[
+64,
+"WeightDistrib, r = 26",
+"4.2e-10",
+4.2e-10
+],
+[
+65,
+"SumCollector",
+"eps",
+0.0
+],
+[
+82,
+"LempelZiv, r = 0",
+"7.1e-4",
+0.00071
+],
+[
+86,
+"LongestHeadRun, r = 0",
+"1.0e-10",
+1e-10
+],
+[
+87,
+"LongestHeadRun, r = 27",
+"5.4e-10",
+5.4e-10
+],
+[
+88,
+"PeriodsInStrings, r = 0",
+"1.7e-6",
+1.7e-06
+],
+[
+89,
+"PeriodsInStrings, r = 20",
+"6.5e-7",
+6.5e-07
+],
+[
+101,
+"Run of bits, r = 0",
+"eps",
+0.0
+],
+[
+102,
+"Run of bits, r = 27",
+"1.1e-16",
+1.1e-16
+]
+]
+},
+"62089911|4": {
+"a": "62089911",
+"P": 4,
+"i": 4,
+"seed": "123",
+"cpu": "03:31:27.96",
+"nstat": 153,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+2,
+"SerialOver, r = 22",
+"1 \u2212 eps1",
+1.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+11,
+"CollisionOver, t = 21",
+"eps",
+0.0
+],
+[
+12,
+"CollisionOver, t = 21",
+"eps",
+0.0
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+30,
+"CouponCollector, r = 0",
+"4.4e-16",
+4.4e-16
+],
+[
+31,
+"CouponCollector, r = 10",
+"4.4e-16",
+4.4e-16
+],
+[
+32,
+"CouponCollector, r = 20",
+"2.2e-16",
+2.2e-16
+],
+[
+33,
+"CouponCollector, r = 27",
+"3.3e-16",
+3.3e-16
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+40,
+"Permutation, t = 3",
+"1.7e-4",
+0.00017
+],
+[
+41,
+"Permutation, t = 5",
+"1 \u2212 6.2e-5",
+0.999938
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+44,
+"CollisionPermut, r = 0",
+"eps",
+0.0
+],
+[
+45,
+"CollisionPermut, r = 10",
+"eps",
+0.0
+],
+[
+46,
+"MaxOft, t = 8",
+"1 \u2212 eps1",
+1.0
+],
+[
+47,
+"MaxOft, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+48,
+"MaxOft, t = 24",
+"1 \u2212 eps1",
+1.0
+],
+[
+49,
+"MaxOft, t = 32",
+"1 \u2212 eps1",
+1.0
+],
+[
+59,
+"WeightDistrib, r = 0",
+"1.4e-10",
+1.4e-10
+],
+[
+60,
+"WeightDistrib, r = 20",
+"1.5e-8",
+1.5e-08
+],
+[
+61,
+"WeightDistrib, r = 28",
+"4.2e-9",
+4.2e-09
+],
+[
+62,
+"WeightDistrib, r = 0",
+"9.2e-15",
+9.2e-15
+],
+[
+63,
+"WeightDistrib, r = 10",
+"8.1e-11",
+8.1e-11
+],
+[
+64,
+"WeightDistrib, r = 26",
+"eps",
+0.0
+],
+[
+65,
+"SumCollector",
+"eps",
+0.0
+],
+[
+73,
+"GCD",
+"5.1e-5",
+5.1e-05
+],
+[
+87,
+"LongestHeadRun, r = 27",
+"3.8e-4",
+0.00038
+],
+[
+88,
+"PeriodsInStrings, r = 0",
+"1 \u2212 2.2e-14",
+0.999999999999978
+],
+[
+89,
+"PeriodsInStrings, r = 20",
+"1 \u2212 eps1",
+1.0
+]
+]
+},
+"62089911|64": {
+"a": "62089911",
+"P": 64,
+"i": 64,
+"seed": "123",
+"cpu": "03:37:43.51",
+"nstat": 153,
+"rows": [
+[
+1,
+"SerialOver, r = 0",
+"1 \u2212 eps1",
+1.0
+],
+[
+2,
+"SerialOver, r = 22",
+"1 \u2212 eps1",
+1.0
+],
+[
+3,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+4,
+"CollisionOver, t = 2",
+"1 \u2212 eps1",
+1.0
+],
+[
+5,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+6,
+"CollisionOver, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+7,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+8,
+"CollisionOver, t = 7",
+"1 \u2212 eps1",
+1.0
+],
+[
+9,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+10,
+"CollisionOver, t = 14",
+"1 \u2212 eps1",
+1.0
+],
+[
+11,
+"CollisionOver, t = 21",
+"1 \u2212 eps1",
+1.0
+],
+[
+12,
+"CollisionOver, t = 21",
+"1 \u2212 eps1",
+1.0
+],
+[
+13,
+"BirthdaySpacings, t = 2",
+"eps",
+0.0
+],
+[
+14,
+"BirthdaySpacings, t = 3",
+"eps",
+0.0
+],
+[
+15,
+"BirthdaySpacings, t = 4",
+"eps",
+0.0
+],
+[
+16,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+17,
+"BirthdaySpacings, t = 7",
+"eps",
+0.0
+],
+[
+18,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+19,
+"BirthdaySpacings, t = 8",
+"eps",
+0.0
+],
+[
+20,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+21,
+"BirthdaySpacings, t = 16",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP1, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs mNP2, t = 3",
+"eps",
+0.0
+],
+[
+22,
+"ClosePairs NJumps, t = 3",
+"1 \u2212 eps1",
+1.0
+],
+[
+23,
+"ClosePairs NP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs mNP1, t = 5",
+"eps",
+0.0
+],
+[
+23,
+"ClosePairs NJumps, t = 5",
+"1 \u2212 eps1",
+1.0
+],
+[
+24,
+"ClosePairs NP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP, t = 9",
+"3.2e-157",
+3.2e-157
+],
+[
+24,
+"ClosePairs mNP1, t = 9",
+"eps",
+0.0
+],
+[
+24,
+"ClosePairs NJumps, t = 9",
+"1 \u2212 eps1",
+1.0
+],
+[
+25,
+"ClosePairs NP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP, t = 16",
+"1.8e-79",
+1.8e-79
+],
+[
+25,
+"ClosePairs mNP1, t = 16",
+"eps",
+0.0
+],
+[
+25,
+"ClosePairs NJumps, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+28,
+"SimpPoker, r = 0",
+"1.3e-4",
+0.00013
+],
+[
+29,
+"SimpPoker, r = 25",
+"3.6e-7",
+3.6e-07
+],
+[
+30,
+"CouponCollector, r = 0",
+"eps",
+0.0
+],
+[
+31,
+"CouponCollector, r = 10",
+"eps",
+0.0
+],
+[
+32,
+"CouponCollector, r = 20",
+"eps",
+0.0
+],
+[
+33,
+"CouponCollector, r = 27",
+"eps",
+0.0
+],
+[
+34,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+35,
+"Gap, r = 25",
+"eps",
+0.0
+],
+[
+36,
+"Gap, r = 0",
+"eps",
+0.0
+],
+[
+37,
+"Gap, r = 20",
+"eps",
+0.0
+],
+[
+38,
+"Run, r = 0",
+"0.9997",
+0.9997
+],
+[
+39,
+"Run, r = 15",
+"1 \u2212 3.7e-5",
+0.999963
+],
+[
+40,
+"Permutation, t = 3",
+"6.9e-5",
+6.9e-05
+],
+[
+41,
+"Permutation, t = 5",
+"1 \u2212 1.1e-6",
+0.9999989
+],
+[
+42,
+"Permutation, t = 7",
+"eps",
+0.0
+],
+[
+43,
+"Permutation, t = 10",
+"1 \u2212 eps1",
+1.0
+],
+[
+44,
+"CollisionPermut, r = 0",
+"eps",
+0.0
+],
+[
+45,
+"CollisionPermut, r = 10",
+"eps",
+0.0
+],
+[
+46,
+"MaxOft, t = 8",
+"1 \u2212 eps1",
+1.0
+],
+[
+47,
+"MaxOft, t = 16",
+"1 \u2212 eps1",
+1.0
+],
+[
+48,
+"MaxOft, t = 24",
+"1 \u2212 eps1",
+1.0
+],
+[
+49,
+"MaxOft, t = 32",
+"1 \u2212 eps1",
+1.0
+],
+[
+59,
+"WeightDistrib, r = 0",
+"1.3e-14",
+1.3e-14
+],
+[
+60,
+"WeightDistrib, r = 20",
+"2.9e-9",
+2.9e-09
+],
+[
+61,
+"WeightDistrib, r = 28",
+"9.7e-11",
+9.7e-11
+],
+[
+62,
+"WeightDistrib, r = 0",
+"1.3e-13",
+1.3e-13
+],
+[
+63,
+"WeightDistrib, r = 10",
+"1.3e-8",
+1.3e-08
+],
+[
+64,
+"WeightDistrib, r = 26",
+"2.9e-15",
+2.9e-15
+],
+[
+65,
+"SumCollector",
+"eps",
+0.0
+],
+[
+82,
+"LempelZiv, r = 0",
+"6.8e-5",
+6.8e-05
+],
+[
+84,
+"Fourier3, r = 0",
+"1.1e-6",
+1.1e-06
+],
+[
+85,
+"Fourier3, r = 27",
+"9.2e-7",
+9.2e-07
+],
+[
+92,
+"HammingCorr, L = 30",
+"0.9991",
+0.9991
+],
+[
+101,
+"Run of bits, r = 0",
+"4.1e-12",
+4.1e-12
+],
+[
+102,
+"Run of bits, r = 27",
+"4.6e-12",
+4.6e-12
+]
+]
+}
+}
