@@ -71,5 +71,6 @@ KS tests are computed by the scripts in `stats/`.
 
 ## Citation and license
 
-Cite the companion article; the final bibliographic record, repository URL, release tag and DOI will be added on
-publication. The code and data are released under the MIT License (see `LICENSE`).
+Repository: https://github.com/bbenyoussef25/BenYoussefMLCG31
+
+Cite the companion article; the final bibliographic record, release tag and DOI will be added on publication. The code and data are released under the MIT License (see `LICENSE`).
